@@ -6,7 +6,7 @@
 <h3 align="center">First Aid — Dr. Islam Sabry</h3>
 
 <p align="center">
-  <a href="https://github.com/dr-islam-sabry/first-aid-dr-islam/releases/latest/download/FirstAidDrIslam-v47.apk"><b>⬇️ تحميل التطبيق (APK)</b></a>
+  <a href="https://github.com/dr-islam-sabry/first-aid-dr-islam/releases/latest/download/FirstAidDrIslam-latest.apk"><b>⬇️ تحميل التطبيق (APK)</b></a>
   &nbsp;·&nbsp;
   <a href="https://firstaid-dr-islam.pages.dev">النسخة اللي بتشتغل من المتصفح</a>
 </p>
